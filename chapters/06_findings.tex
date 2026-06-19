@@ -1,0 +1,84 @@
+﻿\chapter{Findings}
+
+\section{Direct Relationships (Hypotheses 1 and 2)}
+
+To examine the relationships between the research variables, Pearson correlation tests were
+conducted. Table~\ref{tab:correlations} presents a summary of the correlations.
+
+\begin{table}[h]
+  \centering
+  \caption{Summary of Pearson correlations between independent variables and employee
+  productivity}
+  \label{tab:correlations}
+  \begin{tabular}{@{}llccc@{}}
+    \toprule
+    \textbf{Dependent Variable} & \textbf{Independent Variable} & \textbf{$r$} &
+    \textbf{$p$} & \textbf{Hypothesis Status} \\
+    \midrule
+    Productivity & Technological Innovation (H1) & 0.199 & 0.283 & Not supported \\
+    Productivity & Organizational Entrepreneurship (H2) & 0.545 & $< 0.01$ & Supported \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\textbf{Hypothesis 1 (H1):} It was hypothesized that perceived technological innovation
+(Kiosk implementation) would have a significant positive effect on employee productivity.
+The findings show no statistically significant relationship between the variables
+($r = 0.199$, $p = 0.283$). H1 was therefore \textbf{not supported}
+(Figure~\ref{fig:scatter-h1}).
+
+\begin{figure}[h]
+  \centering
+  \input{figures/scatter_h1_tech_productivity.tex}
+  \caption{Scatter plot: Perceived Technological Innovation (Tech\_Mean) vs. Employee
+  Productivity (Prod\_Mean). No significant linear relationship is visually apparent,
+  consistent with the non-significant correlation.}
+  \label{fig:scatter-h1}
+\end{figure}
+
+\textbf{Hypothesis 2 (H2):} It was hypothesized that perceived organizational
+technological entrepreneurship would have a significant positive effect on employee
+productivity. A positive, moderate, and statistically significant relationship was found
+between organizational entrepreneurship and employee productivity ($r = 0.545$,
+$p < 0.01$). The higher employees perceived organizational entrepreneurship, the higher
+their reported productivity. H2 was therefore \textbf{supported}
+(Figure~\ref{fig:scatter-h2}).
+
+\begin{figure}[h]
+  \centering
+  \input{figures/scatter_h2_entrep_productivity.tex}
+  \caption{Scatter plot: Perceived Organizational Entrepreneurship (Entrep\_Mean) vs.
+  Employee Productivity (Prod\_Mean). A positive trend is visually apparent, consistent
+  with the significant correlation.}
+  \label{fig:scatter-h2}
+\end{figure}
+
+\section{Testing the Moderation Model (Hypothesis 3)}
+
+To test the moderation hypothesis (H3) -- that organizational entrepreneurship moderates
+and intensifies the relationship between technology and productivity -- a hierarchical
+linear regression was conducted. Table~\ref{tab:regression} presents the model summary.
+
+\begin{table}[h]
+  \centering
+  \caption{Hierarchical regression: variance explained by model step}
+  \label{tab:regression}
+  \begin{tabular}{@{}clccc@{}}
+    \toprule
+    \textbf{Model} & \textbf{Variables Entered} & \textbf{$\Delta R^2$} &
+    \textbf{Sig.\ $F$ Change} & \textbf{Interaction $p$} \\
+    \midrule
+    1 & Technological Innovation, Org.\ Entrepreneurship & 0.297 & 0.007 & -- \\
+    2 & Interaction term (Tech $\times$ Entrep) & 0.005 & 0.657 & 0.657 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\textbf{Hypothesis 3 (H3):} It was hypothesized that the positive relationship between
+Kiosk implementation and employee productivity would intensify the more an employee
+perceives the organization as entrepreneurial and supportive. The findings indicate that
+adding the interaction term in Model 2 did not contribute significantly to explaining
+variance in productivity ($\Delta R^2 = 0.005$, $F(1,27) = 0.19$, $p = 0.657$). The
+regression coefficient of the interaction term was not significant ($p = 0.657$). H3 was
+therefore \textbf{not supported} -- organizational entrepreneurship does not act as a
+moderator in this system of relationships.
